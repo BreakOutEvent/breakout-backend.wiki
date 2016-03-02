@@ -37,3 +37,18 @@ Activating the account of a user will normally be done by clicking the activatio
 ```
 GET http://yourdomain.org/activation?token=tokenfromtheemail&email=your@email.org
 ````
+
+## Become a participant
+
+Becoming a participant is done by modifying the users data. An example HTTP Request, which adds a first- and lastname to the user and makes him a participant is shown below. Keep in mind that for this action, you need the users id in the url and you need to be authenticated, as described in TODO: Reference Authentication section here!
+
+```
+PUT /user/YOURUSERSID/ HTTP/1.1
+Authorization: Bearer YOURAUTHENTICATIONTOKEN
+Content-Type: application/json
+Host: yourdomain.org
+Connection: close
+Content-Length: 107
+
+{"firstname":"Jon","lastname":"Doe","participant":{"emergencynumber":"12345","tshirtsize":"XL"}}
+```
