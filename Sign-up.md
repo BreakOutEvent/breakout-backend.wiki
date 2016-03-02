@@ -40,7 +40,7 @@ GET http://yourdomain.org/activation?token=tokenfromtheemail&email=your@email.or
 
 ## Become a participant
 
-Becoming a participant is done by modifying the users data. An example HTTP Request, which adds a first- and lastname to the user and makes him a participant is shown below. Keep in mind that for this action, you need the users id in the url and you need to be authenticated, as described in TODO: Reference Authentication section here!
+Becoming a participant is done by modifying the users data. An example HTTP Request, which adds a first- and lastname to the user and makes him a participant is shown below. Keep in mind that for this action, you need the users id in the url and you need to be authenticated, as described in [Authentication](https://github.com/BreakOutEvent/breakout-backend/wiki/Authentication)
 
 ```
 PUT /user/YOURUSERSID/ HTTP/1.1
