@@ -31,7 +31,7 @@ The server would then respond with `201 Created` if successful. An error respons
 
 As one can see, the user is currently blocked, meaning that he can't do anything until he confirms his registration by clicking on the link in the registration email. This registration email will be sent to the email provided for the user. Information that is not yet entered will be returned as `null`, as well as the password field, which will always be `null`
 
-# Activate the account
+## Activate the account
 
 Activating the account of a user will normally be done by clicking the activation link in the email. This link would be of the following form:
 ```
