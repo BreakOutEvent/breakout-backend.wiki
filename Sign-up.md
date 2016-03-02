@@ -1,5 +1,3 @@
-# Sign-Up Process
-
 ## Create a new user
 
 In order to register a new user you need to send an email and a password to the API. An example HTTP-Request would look like to following:
