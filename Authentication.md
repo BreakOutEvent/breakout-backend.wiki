@@ -1,5 +1,3 @@
-# Authentication
-
 ## Get an access and refresh token
 
 In order to get an access token, you need to have the following data
