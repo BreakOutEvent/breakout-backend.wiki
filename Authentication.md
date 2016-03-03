@@ -35,5 +35,25 @@ As a response you would then get the following Json
 }
 ```
 ## Use the access token
+Accessing protected API endpoints is done by sending the access token in the header of the Http Request. E.g. if one wants to get details about the user to whom an access token belongs to, this can be done via `GET yourdomain.org/me/`. The full request including the authorization header would look like the following:
+
+```
+GET /me/ HTTP/1.1
+Authorization: Bearer YOURACCESSTOKENHERE
+Content-Type: application/json
+Host: yourdomain.org
+Connection: close
+```
 
 ## Get a new access token with the refresh token
+An access token has only a limited time frame in which it is valid. In order to receive a new access token without needing to send the username and password again, the refresh token can be used. The data one needs to provide are the client credentials over Http Basic Auth and the `refresh_token=YOURTOKEN` and `grant_type=refresh_token` in a `x-www-form-urlencoded` body
+```
+POST /oauth/token HTTP/1.1
+Authorization: Basic BASE64ENCODEDCLIENTCREDENTIALS
+Content-Type: application/x-www-form-urlencoded
+Host: yourdomain.org
+Connection: close
+Content-Length: 75
+
+refresh_token=YOURREFRESHTOKEN&grant_type=refresh_token
+```
