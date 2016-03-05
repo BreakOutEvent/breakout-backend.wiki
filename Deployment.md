@@ -31,7 +31,7 @@ The following environment variables should be set. Testing fallbacks for most of
 ### Connection to media upload
 |        Env Variable        | Description |
 | :------------------------  | :---------- |
-| BREAKOUT_API_JWT_SECRET    |  TODO       |
+| BREAKOUT_API_JWT_SECRET    |  A shared secret needed to generate jwt-tokens for api communications for backend-services. (needs to be set at the media uploader/recoder accordingly) |
 
 ### Information about the host
 This information is needed to create valid activation links
