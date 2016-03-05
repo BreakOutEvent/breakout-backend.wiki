@@ -38,5 +38,5 @@ This information is needed to create valid activation links
 
 |        Env Variable        | Description |
 | :------------------------  | :---------- |
-| BREAKOUT_API_HOST          | The hostname at which the api can be reached(e.g. break-out.org) |
+| BREAKOUT_API_HOST          | The hostname at which the api can be reached (e.g. break-out.org) |
 | BREAKOUT_API_PORT          | The port of the API (e.g. 80) |
