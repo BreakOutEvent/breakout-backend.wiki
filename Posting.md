@@ -25,8 +25,8 @@ As a response you would then get the following Json
   "date": 1457792889,
   "distance": null,
   "postingLocation": {
-    "latitude": null,
-    "longitude": null
+    "latitude": 0123,
+    "longitude": 4567
   },
   "media": [
     {
