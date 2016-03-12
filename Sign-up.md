@@ -23,11 +23,21 @@ The server would then respond with `201 Created` if successful. An error respons
   "gender": null,
   "id": 2,
   "participant": null,
+"profilePic": {
+    "id": 3,
+    "type": "IMAGE",
+    "uploadToken": "eyJ0eXAiOiJKVdQiLCJhbGc2OiJIUzUxMiJ9.eyJzdWJqZWN0IjoiMyJ9.eH3J3WNmiDy6xuNidDdzFCuuuV3P2oLbOsvpTr1xocK1JZouarEx2jzEpoaIs_V2FRsgrRftOwFBLdfrA-_aNw",
+    "sizes": []
+  },
   "blocked": true
 }
 ```
 
 As one can see, the user is currently blocked, meaning that he can't do anything until he confirms his registration by clicking on the link in the registration email. This registration email will be sent to the email provided for the user. Information that is not yet entered will be returned as `null`, as well as the password field, which will always be `null`
+
+The uploadTokens in profilePic will authorize you to upload your profile image at the Uploader-Service.
+See detailed instructions here: [Media](https://github.com/BreakOutEvent/breakout-backend/wiki/Media)
+
 
 ## Activate the account
 
