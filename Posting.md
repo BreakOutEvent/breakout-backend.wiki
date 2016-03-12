@@ -14,7 +14,7 @@ Content-Type: application/json
 Host: yourdomain.org
 Connection: close
 
-{"text": "testposting", "postLocation": {"latitude":"0123", "longitude":"4567"}, "media": ["image"]}
+{"text": "testposting", "postingLocation": {"latitude":"0123", "longitude":"4567"}, "media": ["image"]}
 ```
 
 As a response you would then get the following Json
@@ -23,7 +23,7 @@ As a response you would then get the following Json
   "id": 1,
   "text": "testposting",
   "date": 1457792889,
-  "distance": null,
+  "distance": 202.121,
   "postingLocation": {
     "latitude": 0123,
     "longitude": 4567
