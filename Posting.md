@@ -3,7 +3,7 @@
 To be able to create a new Posting you have to have an User and access token
 In order to post your current location your User has to be Participant, as well as part of a Team
 
-Parameters `text`, `postLocation` and `media` are optional, but you have to have one of them. `date`, which is the local unixtimestamp of the client, is mandantory.
+Parameters `text`, `postLocation` and `uploadMediaTypes` are optional, but you have to have one of them. `date`, which is the local unixtimestamp of the client, is mandantory.
 
 `media` has to be an array of the mediatypes you want include in your Posting, acceptable values are: `image`, `video` and `audio`, multiple values are possible.
 
@@ -17,7 +17,7 @@ Connection: close
 {
   "text": "testposting",
   "postingLocation": {"latitude":"0123", "longitude":"4567"},
-  "media": ["image"],
+  "uploadMediaTypes": ["image"],
   "date": 1461455777000
 }
 ```
