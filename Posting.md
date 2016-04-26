@@ -5,7 +5,7 @@ In order to post your current location your User has to be Participant, as well 
 
 Parameters `text`, `postLocation` and `uploadMediaTypes` are optional, but you have to have one of them. `date`, which is the local unixtimestamp of the client, is mandantory.
 
-`media` has to be an array of the mediatypes you want include in your Posting, acceptable values are: `image`, `video` and `audio`, multiple values are possible.
+`uploadMediaTypes` has to be an array of the mediatypes you want include in your Posting, acceptable values are: `image`, `video` and `audio`, multiple values are possible.
 
 ```
 POST /oauth/token HTTP/1.1
