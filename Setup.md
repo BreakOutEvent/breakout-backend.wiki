@@ -1,0 +1,36 @@
+# How do I run this?
+There are two ways how to run this backend: You can either run the breakout-backend via the `gradlew` build script, or run the it from the Dockerfile 
+
+## Prerequisites
+### Database
+The breakout-backend uses MariaDB as its persistent storage, so you need to have a database up and running. The easiest way to do this is to use the `mariadb` image from Dockerhub. You can start a database as follows: 
+
+```
+docker run --name breakout-mariadb -e MYSQL_DATABASE=breakout -e MYSQL_ROOT_PASSWORD=root -p "3306:3306" -d mariadb
+```
+
+If you are part of BreakOut e. V., you can now additionally import a data dump provided to you by some BreakOut e. V. members to have test data available.
+
+### Configuration File
+Most configurations are done via `.properties` files that are located in `src/main/resources/`. Talk to a member of a BreakOut e. V. member to get a `.properties` file with all the needed secrets already filled in.
+
+
+## With Gradle
+You need to export the `SPRING_PROFILES_ACTIVE` environment variable to a matching properties file. 
+
+For example, if you want your application to pick up the properties file called `application-production.properties`, you would need to set `SPRING_PROFILES_ACTIVE=production`. 
+
+After setting the environment variable your instance of breakout-backend can be started with 
+
+```sh
+./gradlew bootRun
+```
+
+Setting the environment variable and running the breakout-backend can also be combined to:
+
+```sh
+SPRING_PROFILES_ACTIVE=production ./gradlew bootRun
+```
+
+## With Docker
+No documentation here yet 😞 
