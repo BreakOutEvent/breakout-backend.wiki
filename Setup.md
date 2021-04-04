@@ -11,6 +11,12 @@ docker run --name breakout-mariadb -e MYSQL_DATABASE=breakout -e MYSQL_ROOT_PASS
 
 If you are part of BreakOut e. V., you can now additionally import a data dump provided to you by some BreakOut e. V. members to have test data available.
 
+#### Database seeding
+You need to initialize the database with following data: 
+```sql
+INSERT INTO `breakout`.`oauth_client_details` (`client_id`, `client_secret`, `scope`, `authorized_grant_types`, `access_token_validity`, `refresh_token_validity`) VALUES ('client_app', '123456789', 'read, write', 'password', '7200', '70000000');
+```
+
 ### Configuration File
 Most configurations are done via `.properties` files that are located in `src/main/resources/`. Talk to a member of a BreakOut e. V. member to get a `.properties` file with all the needed secrets already filled in.
 
