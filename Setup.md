@@ -33,6 +33,8 @@ SPRING_PROFILES_ACTIVE=production ./gradlew bootRun
 ```
 
 ## With Docker
+!Warning: Does not work.!
+
 If you don't want to develop the backend but need a local instance, you can use the Dockerfile to run it locally. You also need the database to be run locally.
 
 Install Docker. Build the container locally with  
@@ -44,3 +46,4 @@ Then run the container with
 ```sh
 docker run breakout-backend
 ```
+
