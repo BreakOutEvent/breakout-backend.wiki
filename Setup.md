@@ -14,7 +14,7 @@ If you are part of BreakOut e. V., you can now additionally import a data dump p
 #### Database seeding
 You need to initialize the database with following data: 
 ```sql
-INSERT INTO `breakout`.`oauth_client_details` (`client_id`, `client_secret`, `scope`, `authorized_grant_types`, `access_token_validity`, `refresh_token_validity`) VALUES ('client_app', '123456789', 'read, write', 'password', '7200', '70000000');
+INSERT INTO `breakout`.`oauth_client_details` (`client_id`, `client_secret`, `scope`, `authorized_grant_types`, `access_token_validity`, `refresh_token_validity`) VALUES ('client_app', '123456789', 'read,write', 'password', '7200', '70000000');
 ```
 
 ### Configuration File
