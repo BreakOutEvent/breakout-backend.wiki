@@ -14,6 +14,7 @@ If you are part of BreakOut e. V., you can now additionally import a data dump p
 ### Configuration File
 Most configurations are done via `.properties` files that are located in `src/main/resources/`. Talk to a member of a BreakOut e. V. member to get a `.properties` file with all the needed secrets already filled in.
 
+Be aware that the IP address for the database might differ if you're using Docker Toolbox.
 
 ## With Gradle
 You need to export the `SPRING_PROFILES_ACTIVE` environment variable to a matching properties file. 
