@@ -1,5 +1,5 @@
 # How do I run this?
-There are two ways how to run this backend: You can either run the breakout-backend via the `gradlew` build script, or run the it from the Dockerfile 
+There are two ways how to run this backend: You can either run the breakout-backend via the `gradlew` build script, or run the it from the Dockerfile. For instructions see below.
 
 ## Prerequisites
 ### Database
