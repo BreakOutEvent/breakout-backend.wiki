@@ -3,7 +3,7 @@ There are two ways how to run this backend: You can either run the breakout-back
 
 ## Prerequisites
 ### Database
-The breakout-backend uses MariaDB as its persistent storage, so you need to have a database up and running. The easiest way to do this is to use the `mariadb` image from Dockerhub. You can start a database as follows: 
+The breakout-backend uses MariaDB as its persistent storage, so you need to have a database up and running. The easiest way to do this is to use the `mariadb` image from Dockerhub. First, install [Docker Desktop](https://www.docker.com/products/docker-desktop). You can create a database by running this command in a command-line terminal: 
 
 ```
 docker run --name breakout-mariadb -e MYSQL_DATABASE=breakout -e MYSQL_ROOT_PASSWORD=root -p "3306:3306" -d mariadb
@@ -12,7 +12,7 @@ docker run --name breakout-mariadb -e MYSQL_DATABASE=breakout -e MYSQL_ROOT_PASS
 If you are part of BreakOut e. V., you can now additionally import a data dump provided to you by some BreakOut e. V. members to have test data available.
 
 #### Database seeding
-You need to initialize the database with following data: 
+You need to initialize the database with following data. For this, you can use a SQL client like [Heidi SQL](https://www.heidisql.com/download.php)
 ```sql
 INSERT INTO `breakout`.`oauth_client_details` (`client_id`, `client_secret`, `scope`, `authorized_grant_types`, `access_token_validity`, `refresh_token_validity`) VALUES ('client_app', '123456789', 'read,write', 'password', '7200', '70000000');
 ```
