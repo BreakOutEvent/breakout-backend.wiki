@@ -15,14 +15,6 @@ The breakout-backend uses MariaDB as its persistent storage, so you need to have
 docker run --name breakout-mariadb -e MYSQL_DATABASE=breakout -e MYSQL_ROOT_PASSWORD=root -p "3306:3306" -d mariadb
 ```
 
-If you are part of BreakOut e. V., you can now additionally import a data dump provided to you by some BreakOut e. V. members to have test data available.
-
-#### Database seeding
-After you ran the backend for the first time (see below) and the DB was initialized, you need to update the database with following data. For this, you can use a SQL client like [Heidi SQL](https://www.heidisql.com/download.php)
-```sql
-INSERT INTO `breakout`.`oauth_client_details` (`client_id`, `client_secret`, `scope`, `authorized_grant_types`, `access_token_validity`, `refresh_token_validity`) VALUES ('client_app', '123456789', 'read,write', 'password', '7200', '70000000');
-```
-
 ### Configuration File
 Most configurations are done via `.properties` files that are located in `src/main/resources/`. Talk to a member of a BreakOut e. V. member to get a `.properties` file with all the needed secrets already filled in.
 
@@ -60,3 +52,10 @@ Then run the container with
 docker run breakout-backend
 ```
 
+
+#### Database seeding
+After you ran the backend for the first time (see below) and the DB was initialized, you need to update the database with following data. For this, you can use a SQL client like [Heidi SQL](https://www.heidisql.com/download.php)
+If you are part of BreakOut e. V., you can now additionally import a data dump provided to you by some BreakOut e. V. members to have test data available.
+```sql
+INSERT INTO `breakout`.`oauth_client_details` (`client_id`, `client_secret`, `scope`, `authorized_grant_types`, `access_token_validity`, `refresh_token_validity`) VALUES ('client_app', '123456789', 'read,write', 'password', '7200', '70000000');
+```
