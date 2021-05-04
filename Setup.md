@@ -21,6 +21,8 @@ Most configurations are done via `.properties` files that are located in `src/ma
 Be aware that the IP address for the database might differ if you're using Docker Toolbox.
 
 ## With Gradle
+We recommend using [OpenJDK8](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot) as Java version.
+
 You need to export the `SPRING_PROFILES_ACTIVE` environment variable to a matching properties file. 
 
 For example, if you want your application to pick up the properties file called `application-production.properties`, you would need to set `SPRING_PROFILES_ACTIVE=production`. 
@@ -37,6 +39,13 @@ Setting the environment variable and running the breakout-backend can also be co
 SPRING_PROFILES_ACTIVE=production ./gradlew bootRun
 ```
 
+#### Database seeding
+After you ran the backend for the first time (see below) and the DB was initialized, you need to update the database with following data. For this, you can use a SQL client like [Heidi SQL](https://www.heidisql.com/download.php)
+If you are part of BreakOut e. V., you can now additionally import a data dump provided to you by some BreakOut e. V. members to have test data available.
+```sql
+INSERT INTO `breakout`.`oauth_client_details` (`client_id`, `client_secret`, `scope`, `authorized_grant_types`, `access_token_validity`, `refresh_token_validity`) VALUES ('client_app', '123456789', 'read,write', 'password', '7200', '70000000');
+```
+
 ## With Docker
 !Warning: Does not work.!
 
@@ -50,12 +59,4 @@ docker build . -t breakout-backend
 Then run the container with
 ```sh
 docker run breakout-backend
-```
-
-
-#### Database seeding
-After you ran the backend for the first time (see below) and the DB was initialized, you need to update the database with following data. For this, you can use a SQL client like [Heidi SQL](https://www.heidisql.com/download.php)
-If you are part of BreakOut e. V., you can now additionally import a data dump provided to you by some BreakOut e. V. members to have test data available.
-```sql
-INSERT INTO `breakout`.`oauth_client_details` (`client_id`, `client_secret`, `scope`, `authorized_grant_types`, `access_token_validity`, `refresh_token_validity`) VALUES ('client_app', '123456789', 'read,write', 'password', '7200', '70000000');
 ```
